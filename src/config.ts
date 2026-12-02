@@ -35,18 +35,10 @@ export const ANDROID_PACKAGE = "com.hunterx.mobile";
 
 export const COMPANY = {
   name: "Hunterx Technologies",
-  address: {
-    street: "454 Royal Town, Mathigiri",
-    city: "Hosur",
-    postalCode: "635109",
-    country: "India",
-  },
   email: "customercare@hunterx.co.in",
   grievanceOfficer: "Balakumaran Ramalingam Muthupalani",
   rewardsPartner: "Gymgasm",
 } as const;
-
-export const COMPANY_ADDRESS_LINE = `${COMPANY.address.street}, ${COMPANY.address.city} ${COMPANY.address.postalCode}, ${COMPANY.address.country}`;
 
 /**
  * HunterX ranks, lowest to highest. Used by the ranks section, the FAQ and

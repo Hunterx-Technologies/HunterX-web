@@ -7,7 +7,7 @@ summary: "HunterX is free to download. These Terms explain how the game works, f
 
 ## 1. About These Terms
 
-These Terms and Conditions ("Terms") are a binding agreement between you and Hunterx Technologies, 454 Royal Town, Mathigiri, Hosur 635109, India ("HunterX", "we", "us"). They govern your use of the HunterX mobile app, our website at https://hunterx.co.in and related services (the "Services").
+These Terms and Conditions ("Terms") are a binding agreement between you and Hunterx Technologies ("HunterX", "we", "us"). They govern your use of the HunterX mobile app, our website at https://hunterx.co.in and related services (the "Services").
 
 HunterX is a fitness and habit app. You complete daily quests, earn experience points (XP), build streaks, climb levels and ranks, appear on leaderboards and can win eligible rewards from our reward partner.
 
@@ -192,6 +192,5 @@ If we cannot resolve it, the courts at Hosur, Tamil Nadu, India have exclusive j
 **Contact and grievance officer.**
 
 Hunterx Technologies  
-454 Royal Town, Mathigiri, Hosur 635109, India  
 Email: customercare@hunterx.co.in  
 Grievance officer: Balakumaran Ramalingam Muthupalani (customercare@hunterx.co.in)

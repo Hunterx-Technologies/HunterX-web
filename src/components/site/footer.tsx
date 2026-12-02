@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { COMPANY, COMPANY_ADDRESS_LINE, FOOTER_LINKS } from "@/config";
+import { COMPANY, FOOTER_LINKS } from "@/config";
 import { Container } from "@/components/ui/section";
 import { SocialLinks } from "./social-links";
 import { Wordmark } from "./wordmark";
@@ -44,8 +44,6 @@ export function Footer() {
             <span className="font-semibold text-foreground">
               {COMPANY.name}
             </span>
-            <br />
-            {COMPANY_ADDRESS_LINE}
             <br />
             <a
               href={`mailto:${COMPANY.email}`}

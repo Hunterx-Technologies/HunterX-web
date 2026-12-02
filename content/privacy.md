@@ -17,7 +17,6 @@ By creating an account or using the Services, you confirm that you have read thi
 |  |  |
 | --- | --- |
 | Legal entity | Hunterx Technologies |
-| Registered address | 454 Royal Town, Mathigiri, Hosur 635109, India |
 | Website | https://hunterx.co.in |
 | Support and privacy email | customercare@hunterx.co.in |
 | Grievance officer | Balakumaran Ramalingam Muthupalani, Grievance Officer |
@@ -190,7 +189,6 @@ We may update this policy when our features, providers or legal duties change. T
 For privacy questions, requests or complaints, contact:
 
 **Hunterx Technologies**  
-454 Royal Town, Mathigiri, Hosur 635109, India  
 Email: customercare@hunterx.co.in  
 Grievance officer: Balakumaran Ramalingam Muthupalani, Grievance Officer (customercare@hunterx.co.in)
 

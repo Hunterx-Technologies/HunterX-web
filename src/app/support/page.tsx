@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight, Mail } from "lucide-react";
-import { COMPANY, COMPANY_ADDRESS_LINE, SUPPORT } from "@/config";
+import { COMPANY, SUPPORT } from "@/config";
 import { pageMetadata } from "@/lib/seo";
 import { buttonVariants } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
@@ -103,8 +103,6 @@ export default function SupportPage() {
             </span>
             <br />
             {COMPANY.name}
-            <br />
-            {COMPANY_ADDRESS_LINE}
             <br />
             <a
               href={`mailto:${COMPANY.email}`}
