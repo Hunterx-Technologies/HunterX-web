@@ -1,6 +1,6 @@
 ---
 title: "Privacy Policy"
-updated: "15 November 2026"
+updated: "3 December 2026"
 summary: "We collect only what HunterX needs to run quests, XP, streaks and rewards. Health data from Apple Health or Health Connect stays on your phone. We never sell your data and never use health data for advertising."
 ---
 
@@ -42,13 +42,15 @@ If you use friends, we store your friend requests and friendships (including fri
 
 **3.6 Photos and files.** An avatar or other image you upload, any image you attach to feedback, and photos you submit as proof for quests. These files are stored with our file-storage provider (Section 6). Quest proof photos are reviewed by HunterX team members through our admin panel, who may approve them, ask you to resubmit, or reject them with a reason. They are deleted when you delete your account, and when you submit new proof the earlier photo is deleted.
 
-**3.7 Device and notification information.** If you turn on push notifications, we process a push token for your device (issued through Apple Push Notification service on iOS or Firebase Cloud Messaging on Android, and passed through Expo), your device platform and app version, your time zone, your preferred reminder time, the last time the app was opened on that device, and your notification settings. We use your time zone and reminder time to send reminders at a sensible local time and to hold notifications during quiet hours, and the last-opened time to decide whether to send a reminder when you have not used the app for a while.
+**3.7 Device and notification information.** If you turn on push notifications, we process a push token for your device (issued through Apple Push Notification service on iOS or Firebase Cloud Messaging on Android, and passed through Expo), your device platform and app version, your time zone, your preferred reminder time, the last time the app was opened on that device, and your notification settings. We use your time zone and reminder time to send reminders at a sensible local time, and the last-opened time to decide whether to send a reminder when you have not used the app for a while.
 
 **3.8 Feedback and support.** The messages, contact details and attachments you send when you contact us or submit feedback. When you submit feedback in the app, we also receive your name, email address, Hunter ID, app version, device operating system, level and any screenshot you attach. We send an alert containing this information to a private team channel on Discord (Section 6.1).
 
 **3.9 Referrals and rewards.** Referral codes, reward eligibility, scratch-card and coupon activity, and redemption status.
 
 **3.10 Technical and security logs.** Our servers record technical logs such as errors, request times and IP addresses. We use them to keep the Services secure and working.
+
+**3.11 Crash and error reports.** If the app or our servers run into a problem, a crash or error report is sent to us. A report includes your device model, operating system and app version, technical details of what went wrong, and your HunterX user ID so we can find and fix the problem. Reports do not include your password, verification codes or health data, and our servers remove IP addresses and sign-in tokens before a report is sent.
 
 ## 4. How We Use Information
 
@@ -82,9 +84,10 @@ If you withdraw consent, we stop the processing that depended on it. Features th
 | --- | --- |
 | Railway | Hosts our servers, database and cache |
 | Cloudinary | Stores and delivers uploaded images (avatars, feedback screenshots and quest proof photos) |
-| Resend | Sends account and support emails, including OTP codes |
+| Google (Gmail) | Sends account and support emails, including verification codes |
 | Google (Firebase Cloud Messaging), Apple and Expo | Deliver push notifications |
 | Google and Apple | Sign-in (Google Sign-In, Sign in with Apple) |
+| Sentry and Google (Firebase Crashlytics) | Receive crash and error reports from the app and our servers so we can find and fix problems |
 | Discord | Private team alerts when you submit feedback, containing your feedback, name, email, Hunter ID, app and device details and any screenshot you attach |
 
 They may use your information only to provide their services to us, under their own terms and privacy commitments.
@@ -128,6 +131,7 @@ We keep information only as long as we need it for the purposes in this policy o
 | Support messages and attachments | Up to 12 months after the request is closed, or deleted with your account if you ask. |
 | Reward and fraud-prevention records | Up to 12 months after account deletion, without information that identifies you where possible. |
 | Technical and security logs | Up to 90 days. |
+| Crash and error reports | Up to 90 days. |
 | Quest proof photos | While your account is active. Deleted within 30 days of a verified account deletion. If you submit new proof, the earlier photo is deleted. |
 
 When we no longer need information, we delete it or remove anything that identifies you. We may keep specific records longer where the law requires.
@@ -178,7 +182,7 @@ Push notifications are optional and need your permission on your device. If you 
 - **Account and service notifications:** for example updates on feedback you sent us.
 - **Offers and announcements:** news, events and offers from HunterX or our reward partners. These are promotional, so they are **off unless you turn them on**, either by ticking "Also send me offers & announcements" when you enable notifications or in Settings → Offers & Announcements.
 
-We hold non-urgent notifications during quiet hours (10 pm to 7 am in your time zone) and limit how many reminder-type notifications you get each day. We never put sensitive health details in notification text. You can turn each type of notification off in Settings in the app, or turn all notifications off in your device settings, at any time.
+We limit how many reminder-type notifications you get each day. We never put sensitive health details in notification text. You can turn each type of notification off in Settings in the app, or turn all notifications off in your device settings, at any time.
 
 ## 16. Changes to This Policy
 
