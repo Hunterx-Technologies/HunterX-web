@@ -1,6 +1,6 @@
 ---
 title: "Privacy Policy"
-updated: "3 December 2026"
+updated: "5 December 2026"
 summary: "We collect only what HunterX needs to run quests, XP, streaks and rewards. Health data from Apple Health or Health Connect stays on your phone. We never sell your data and never use health data for advertising."
 ---
 
@@ -50,7 +50,7 @@ If you use friends, we store your friend requests and friendships (including fri
 
 **3.10 Technical and security logs.** Our servers record technical logs such as errors, request times and IP addresses. We use them to keep the Services secure and working.
 
-**3.11 Crash and error reports.** If the app or our servers run into a problem, a crash or error report is sent to us. A report includes your device model, operating system and app version, technical details of what went wrong, and your HunterX user ID so we can find and fix the problem. Reports do not include your password, verification codes or health data, and our servers remove IP addresses and sign-in tokens before a report is sent.
+**3.11 Crash and error reports.** If the app or our servers run into a problem, a crash or error report is sent to us. A report includes your device model, operating system and app version, technical details of what went wrong, and your HunterX user ID so we can find and fix the problem. A report from the app may also include the screens you visited just before the problem, how long some screens and requests took, and a short recording of the app screen from the moments before the error, in which all text and images are masked so nothing on screen can be read. Reports do not include your password, verification codes or health data, and our servers remove IP addresses and sign-in tokens before a report is sent.
 
 ## 4. How We Use Information
 
